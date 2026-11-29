@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* ERA Residence Authentic Day Mode: Sun-Bleached Off-White Canvas & Deep Navy Ink */
+  --bg-primary: #F6F4EE;
+  --bg-secondary: #ECE8DF;
+  --text-primary: #101A2C;
+  --text-muted: #5C6577;
+  --accent-warm: #A67F58;
+  --border-hairline: rgba(16, 26, 44, 0.12);
+  --surface-elevated: #FDFCF9;
+}
+
+[data-theme="night"] {
+  /* ERA Residence Authentic Night Mode: Deep Coastal Navy & Warm Limestone Cream */
+  --bg-primary: #0D1420;
+  --bg-secondary: #131D2E;
+  --text-primary: #F4F0E6;
+  --text-muted: #8E99AD;
+  --accent-warm: #D2AD84;
+  --border-hairline: rgba(244, 240, 230, 0.13);
+  --surface-elevated: #152033;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: 'Manrope', sans-serif;
+  font-weight: 300;
+  letter-spacing: -0.01em;
+  overflow-x: hidden;
+  transition: background-color 0.85s cubic-bezier(0.16, 1, 0.3, 1),
+              color 0.85s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Editorial Display Typography Helpers */
+.editorial-headline {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 300;
+  letter-spacing: -0.038em;
+  line-height: 0.96;
+}
+
+.editorial-serif {
+  font-family: 'Instrument Serif', serif;
+  font-weight: 400;
+  letter-spacing: -0.015em;
+}
+
+.hairline-b {
+  border-bottom: 1px solid var(--border-hairline);
+}
+.hairline-t {
+  border-top: 1px solid var(--border-hairline);
+}
+.hairline-r {
+  border-right: 1px solid var(--border-hairline);
+}
+.hairline-l {
+  border-left: 1px solid var(--border-hairline);
+}
+.hairline-box {
+  border: 1px solid var(--border-hairline);
+}
+
+/* Split-line mask wrapper */
+.line-mask {
+  overflow: hidden;
+  display: block;
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--text-primary);
+}
